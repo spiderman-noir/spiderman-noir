@@ -2,7 +2,7 @@
 
 
 <p align="center">
-<a href="https://hits.sh/github.com/larppool/hits/"><img alt="15" src="https://hits.sh/github.com/larppool/hits.svg?label=detectives&color=787878&labelColor=080808"/></a>
+<a href="https://hits.sh/github.com/larppool/hits/"><img alt="15" src="https://hits.sh/github.com/larppool/hits.svg?label=detectives&color=080808&labelColor=787878"/></a>
 <br> 
 <br>
 
