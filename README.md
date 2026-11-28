@@ -11,4 +11,7 @@
 <p align="center">
  
 
-<div align="center">
+<div align="center">   
+
+  [join my friends caleb244 themed discord server](https://discord.gg/c4VHjVS8f)
+
