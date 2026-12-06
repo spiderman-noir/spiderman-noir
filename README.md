@@ -1,4 +1,4 @@
-Readme gifted by scott :-) his user is vilicaleb!!!!!!
+readme gifted by Scott! :-) his user is vilicaleb!!!!!!
 
 <br><br>
 
@@ -26,7 +26,7 @@ ${{\color{#7e898c}\normalsize{\textsf{Luck, be a lady tonight}}}}$
 <br><br>
 
 <p align="center">
-${{\color{#7e898c}\normalsize{\textsf{⠀-⠀social introvert}}}}$
+${{\color{#7e898c}\normalsize{\textsf{⠀I'll link my websites here later}}}}$
 
 #####
 <br><br>
