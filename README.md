@@ -1,4 +1,4 @@
-readme gifted by Scott! :-) his user is vilicaleb!!!!!!
+readme gifted by scott :-) his user is vilicaleb!!!!!!
 
 <br><br>
 
