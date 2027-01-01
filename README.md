@@ -11,17 +11,27 @@
   </th>
   </table>
 
+
+
 <details p align="center">
+
   <summary>
 ♠ ️
   </summary>
   <sup>   
-Spiderman-Noir ‎ ‎ ‎ ‎  of ‎ ‎ ‎ ‎   
+Spiderman-Noir ‎ ‎ ‎ ‎  of ‎ 
+‎ ‎ ‎   
+
   
 
 
             
-kin-town  ‎ ‎ ‎ ‎ ‎ ‎pt-fantastic-hall ‎ ‎ ‎ ‎ ‎ ‎pt-heavyfictkin ‎ ‎ ‎ ‎ ‎ ‎marvelous-pt ‎ ‎ ‎ ‎ ‎ ‎pt-everypony ‎ ‎ ‎ ‎ ‎ the-tempist        and more...‎
+kin-town  ‎ ‎ ‎ ‎ ‎ ‎pt-fantastic-hall ‎ ‎ ‎ ‎ ‎ ‎pt-heavyfictkin ‎ ‎ ‎ ‎ ‎ ‎marvelous-pt ‎ ‎ ‎ ‎ ‎ ‎pt-everypony ‎ ‎ ‎ ‎ ‎ the-tempist        and more...‎  </summary>
+
+
+
+
+
 
 
 
