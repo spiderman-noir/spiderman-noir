@@ -21,7 +21,7 @@
 
 <br>   
   <br><sup>
-    <a href="https://spiderman-noir.atabook.org/">新BOOK</a> ⠀ ⠀<a href="https://pronouns.cc/@chipwhisp">PRN¹</a> ⠀ ⠀<a href="https://pronouns.cc/@spinneret">PRN²</a> 
+    <a href="https://slots.atabook.org/">新BOOK</a> ⠀ ⠀<a href="https://pronouns.cc/@chipwhisp">PRN¹</a> ⠀ ⠀<a href="https://pronouns.cc/@spinneret">PRN²</a> 
   </th>
   </table>
  
